@@ -462,7 +462,7 @@ It uses Playwright for capture and a bundled `@ffmpeg-installer/ffmpeg` binary t
 ## 🔒 Security
 
 - **Authentication** on every non-public route and API (`Authorization: Bearer …`), enforced by the edge proxy.
-- **RBAC + ABAC + Postgres RLS** — three independent layers; the UI gate is a convenience, the database is the source of truth.
+- **CBAC + ABAC + Postgres RLS** — three independent layers; the UI gate is a convenience, the database is the source of truth.
 - **Tenant isolation** by `organization_id` on every query and every agent task.
 - **Secret-scoped agent service** — mutating endpoints require a shared `X-Agent-Secret`.
 - **Audit-logged** — agent and user actions land in `audit_trail` / `agent_events` with full provenance.
