@@ -35,6 +35,7 @@ import {
   Bot,
   ClipboardList,
   Landmark,
+  FileUp,
 } from "lucide-react";
 
 const iconMap: Record<string, LucideIcon> = {
@@ -62,6 +63,7 @@ const iconMap: Record<string, LucideIcon> = {
   Bot,
   ClipboardList,
   Landmark,
+  FileUp,
 };
 
 export function Sidebar() {

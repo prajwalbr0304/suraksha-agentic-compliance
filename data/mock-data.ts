@@ -5,6 +5,7 @@ import { NavItem } from "@/types";
 export const navigationItems: NavItem[] = [
   { title: "Dashboard", href: "/dashboard", icon: "LayoutDashboard" },
   { title: "Upload", href: "/upload", icon: "Upload", personas: ["platform_admin", "org_admin", "bank_manager", "compliance_admin", "compliance_analyst"] },
+  { title: "Offline Upload", href: "/offline-upload", icon: "FileUp", personas: ["platform_admin", "org_admin", "bank_manager", "compliance_admin", "compliance_analyst"] },
   { title: "Documents", href: "/documents", icon: "FolderOpen" },
   { title: "Regulation Center", href: "/regulation-center", icon: "Landmark", personas: ["platform_admin", "org_admin", "bank_manager", "compliance_admin", "compliance_analyst", "internal_auditor"] },
   { title: "Obligations", href: "/obligations", icon: "Scale", personas: ["platform_admin", "org_admin", "bank_manager", "compliance_admin", "compliance_analyst", "security_team", "department_owner"] },

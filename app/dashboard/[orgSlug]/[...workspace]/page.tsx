@@ -21,6 +21,7 @@ import ReportsPage from "@/app/reports/page";
 import SecurityFindingsPage from "@/app/security-findings/page";
 import SettingsPage from "@/app/settings/page";
 import UploadPage from "@/app/upload/page";
+import OfflineUploadPage from "@/app/offline-upload/page";
 
 /**
  * Renders tenant app modules under `/dashboard/{organizationSlug}/…` so the URL
@@ -35,6 +36,8 @@ export default function TenantWorkspaceCatchAllPage() {
   switch (key) {
     case "upload":
       return <UploadPage />;
+    case "offline-upload":
+      return <OfflineUploadPage />;
     case "documents":
       return <DocumentsPage />;
     case "obligations":

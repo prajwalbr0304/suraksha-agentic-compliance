@@ -88,7 +88,7 @@ export function getTenantPathRedirect(
   }
   if (pathname === "/dashboard") return null;
   const workspaceRoots =
-    /^\/(upload|documents|obligations|map-board|my-tasks|knowledge-graph|drift|readiness|evidence|impact|security-findings|reports|audit|agents|settings|analytics)(\/|$)/.test(
+    /^\/(upload|offline-upload|documents|obligations|map-board|my-tasks|knowledge-graph|drift|readiness|evidence|impact|security-findings|reports|audit|agents|settings|analytics)(\/|$)/.test(
       pathname
     ) || pathname.startsWith("/admin/");
   if (workspaceRoots) return `${base}${pathname}`;

@@ -1,0 +1,41 @@
+{
+  "departments": {
+    "Compliance": ["RBI", "audit", "policy", "regulatory", "board", "compliance", "reporting"],
+    "Operations": ["customer", "branch", "transaction", "KYC", "operations", "service"],
+    "Risk Management": ["risk", "stress", "capital", "liquidity", "credit", "market", "operational"],
+    "IT": ["system", "application", "API", "database", "backup", "server", "cloud", "network"],
+    "Security": ["authentication", "firewall", "SIEM", "encryption", "vulnerability", "SOC", "incident"]
+  },
+  "priority": {
+    "critical": ["immediate", "within 24 hours", "breach", "fraud", "incident", "material", "critical", "regulatory action"],
+    "high": ["shall", "must", "board", "audit", "within 7 days", "vulnerability", "risk", "security"],
+    "medium": ["review", "monitor", "submit", "monthly", "quarterly", "report"],
+    "low": ["may", "periodic", "annual", "annually", "document"]
+  },
+  "frequencies": ["daily", "weekly", "monthly", "quarterly", "annually", "within 24 hours", "within 7 days", "within 30 days"],
+  "evidence": [
+    "Maintain report",
+    "Maintain register",
+    "Audit log",
+    "Certificate",
+    "Approval",
+    "Meeting minutes",
+    "Risk assessment",
+    "Policy document",
+    "Training record",
+    "Test report"
+  ],
+  "obligationStarts": [
+    "shall",
+    "must",
+    "is required to",
+    "will ensure",
+    "shall maintain",
+    "shall establish",
+    "shall review",
+    "shall submit",
+    "shall document",
+    "shall monitor",
+    "shall implement"
+  ]
+}
